@@ -1,0 +1,9 @@
+.env
+*.pyc
+.venv/
+data/descompressed/*.dbf
+data/raw/*.dbc
+data/raw/*.dbf
+data/
+data/descompressed/
+data/raw/
